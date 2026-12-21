@@ -1,0 +1,9 @@
+Kubernetes orchestrates containerized applications.
+
+Docker provides containerization capabilities.
+
+Terraform enables infrastructure as code.
+
+Prometheus collects and stores metrics.
+
+Grafana provides visualization and dashboards.
