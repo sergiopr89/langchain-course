@@ -1,0 +1,83 @@
+
+[
+    {
+        "id": "q01",
+        "question": "What is Terraform used for?",
+        "relevant_document_ids": [3],
+        "reference_answer": "Terraform provisions cloud infrastructure.",
+        "category": "factual",
+        "answerable": true
+    },
+    {
+        "id": "q02",
+        "question": "What does MongoDB error E11000 mean?",
+        "relevant_document_ids": [10],
+        "reference_answer": "It indicates a duplicate key violation in a unique index.",
+        "category": "lexical",
+        "answerable": true
+    },
+    {
+        "id": "q03",
+        "question": "How can failed workloads recover automatically?",
+        "relevant_document_ids": [8],
+        "reference_answer": "Kubernetes provides self-healing by restarting failed containers and replacing unhealthy pods.",
+        "category": "semantic",
+        "answerable": true
+    },
+    {
+        "id": "q04",
+        "question": "Which tools collect and visualize metrics?",
+        "relevant_document_ids": [4, 5],
+        "reference_answer": "Prometheus collects and stores time-series metrics, while Grafana provides visualization and dashboards.",
+        "category": "multi_document",
+        "answerable": true
+    },
+    {
+        "id": "q05",
+        "question": "What happens when a container exceeds its memory limit?",
+        "relevant_document_ids": [9],
+        "reference_answer": "The container may be terminated and reported as OOMKilled.",
+        "category": "semantic",
+        "answerable": true
+    },
+    {
+        "id": "q06",
+        "question": "Which database errors indicate uniqueness violations?",
+        "relevant_document_ids": [10, 11],
+        "reference_answer": "MongoDB error E11000 and PostgreSQL error 23505 indicate uniqueness violations.",
+        "category": "multi_document",
+        "answerable": true
+    },
+    {
+        "id": "q07",
+        "question": "What does CrashLoopBackOff indicate?",
+        "relevant_document_ids": [6],
+        "reference_answer": "A Kubernetes container repeatedly fails and restarts.",
+        "category": "lexical",
+        "answerable": true
+    },
+    {
+        "id": "q08",
+        "question": "How do electric guitar pickups work?",
+        "relevant_document_ids": [12],
+        "reference_answer": "They convert string vibrations into electrical signals.",
+        "category": "factual",
+        "answerable": true
+    },
+    {
+        "id": "q09",
+        "question": "Who was Napoleon?",
+        "relevant_document_ids": [],
+        "reference_answer": "There is insufficient information to answer the question.",
+        "category": "unanswerable",
+        "answerable": false
+    },
+    {
+        "id": "q10",
+        "question": "What is the default Kubernetes API server port?",
+        "relevant_document_ids": [],
+        "reference_answer": "There is insufficient information to determine the port.",
+        "category": "unanswerable",
+        "answerable": false
+    }
+]
